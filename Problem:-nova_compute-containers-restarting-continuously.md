@@ -1,6 +1,6 @@
 **Problem**
 
-nova_compute and nova_libvirt containers continuously restart in a compute node
+nova_compute and nova_libvirt containers continuously restarts in a compute node
 
 **Solution**
 
