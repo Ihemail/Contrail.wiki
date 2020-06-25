@@ -27,7 +27,7 @@ This is mostly observed (but not limited to) the following scenarios:
 
 Check if there are any incorrect checksum errors on the host and the virtual machine using the following command:
 
-    `tcpdump -i <interface> -v -nn | grep -i incorrect`
+    tcpdump -i <interface> -v -nn | grep -i incorrect
 
 If you observe any errors as the output of the above command, you can turn off the tx-checksumming parameter. In Contrail, the vrouter makes use of the NIC cards to perform checksum offload for the inner packet (after the header has been added). Some NIC cards do not perform this operation correctly. In such cases, it is advisable to make a note of the driver and the hardware being used before turning off the tx-checksumming parameter. 
 
@@ -37,11 +37,11 @@ By default, the ethtool utility is not installed on the servers. It must be inst
 
 If the OS is CentOS, it can be installed using the following command:
 
-    `yum install ethtool`
+    yum install ethtool
 
 If the OS is Ubuntu, it can be installed using the following command:
 
-    `sudo apt-get install ethtool`
+    sudo apt-get install ethtool
 
 Once the ethtool utility is installed, perform the following steps to disable tx-checksumming:
 
